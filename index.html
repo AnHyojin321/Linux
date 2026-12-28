@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>리눅스마스터 2급 노트</title>
+  <!-- 글꼴. 인터넷이 없으면 PC에 있는 글꼴로 보입니다. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;700&family=Jua&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 여러 곳에서 다시 쓰는 펭귄 그림 -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="penguin" viewBox="0 0 120 150">
+      <ellipse cx="42" cy="142" rx="17" ry="7" fill="#ffb01f"/>
+      <ellipse cx="78" cy="142" rx="17" ry="7" fill="#ffb01f"/>
+      <path d="M18 78C4 92 2 108 6 118c8-2 16-12 18-24z" fill="#1b2a41"/>
+      <path d="M102 78c14 14 16 30 12 40-8-2-16-12-18-24z" fill="#1b2a41"/>
+      <path d="M60 4c28 0 40 20 41 46 1 20 7 32 7 52 0 26-20 40-48 40S12 128 12 102c0-20 6-32 7-52C20 24 32 4 60 4z" fill="#1b2a41"/>
+      <path d="M60 62c20 0 34 16 34 40 0 22-14 32-34 32s-34-10-34-32c0-24 14-40 34-40z" fill="#fff"/>
+      <path d="M60 40c5-9 14-13 21-9 9 5 9 19 3 27-6 7-15 9-24 9s-18-2-24-9c-6-8-6-22 3-27 7-4 16 0 21 9z" fill="#fff"/>
+      <circle cx="45" cy="45" r="5" fill="#1b2a41"/><circle cx="75" cy="45" r="5" fill="#1b2a41"/>
+      <circle cx="46.600" cy="43.400" r="1.600" fill="#fff"/><circle cx="76.600" cy="43.400" r="1.600" fill="#fff"/>
+      <path d="M48 53c4-4 20-4 24 0 1 5-7 11-12 11s-13-6-12-11z" fill="#ffb01f"/>
+      <ellipse cx="36" cy="55" rx="5" ry="3" fill="#ffb3a3"/><ellipse cx="84" cy="55" rx="5" ry="3" fill="#ffb3a3"/>
+    </symbol>
+  </svg>
+
+  <header class="bar">
+    <a class="brand" href="#home"><svg aria-hidden="true"><use href="#penguin"/></svg><span>리눅스마스터 2급</span></a>
+    <nav id="tabs" aria-label="과목"></nav>
+    <input id="search" type="search" placeholder="명령어 찾기" aria-label="명령어나 개념 검색">
+    <div class="tools">
+      <a id="go-mark" href="#bookmark"></a>
+      <a id="go-wrong" href="#wrong"></a>
+    </div>
+    <div id="panel" hidden></div>
+  </header>
+  <main id="main"></main>
+
+  <!-- 목차 -->
+  <script src="content/toc.js"></script>
+  <!-- 단원 -->
+  <script src="content/overview.js"></script>
+  <script src="content/install.js"></script>
+  <script src="content/partition.js"></script>
+  <script src="content/bootmanager.js"></script>
+  <script src="content/user.js"></script>
+  <script src="content/file.js"></script>
+  <script src="content/etc-command.js"></script>
+  <script src="content/permission.js"></script>
+  <script src="content/filesystem.js"></script>
+  <script src="content/shell.js"></script>
+  <script src="content/shell-env.js"></script>
+  <script src="content/process.js"></script>
+  <script src="content/process-util.js"></script>
+  <script src="content/editor.js"></script>
+  <script src="content/editor-use.js"></script>
+  <script src="content/package.js"></script>
+  <script src="content/package-use.js"></script>
+  <script src="content/device.js"></script>
+  <script src="content/device-use.js"></script>
+  <script src="content/xwindow.js"></script>
+  <script src="content/xwindow-use.js"></script>
+  <script src="content/network.js"></script>
+  <script src="content/service.js"></script>
+  <script src="content/service-config.js"></script>
+  <script src="content/trend.js"></script>
+  <script src="content/tech.js"></script>
+  <!-- 모의고사 -->
+  <script src="content/exam1.js"></script>
+  <script src="content/exam2.js"></script>
+  <script src="app.js"></script>
+  <script src="exam.js"></script>
+</body>
+</html>
